@@ -1,0 +1,13 @@
+@charset "utf-8";
+body {
+    background-color: #E99B9C;
+}
+h1 {
+    color: #393333;
+    font-family: Constantia, "Lucida Bright", "DejaVu Serif", Georgia, serif;
+}
+table {
+    background-color: #884B4C;
+    color: #FFFFFF;
+    font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+}
